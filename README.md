@@ -92,16 +92,6 @@ sudo ./onestep.sh
 - xorg-server - Display server to manage the Graphical User Interface.
 
 - base-devel - Package group used for compiling and building software.
-
-- thunar - Fast lightweight file manager from Xfce4
-
-- thunar-archive-plugin - Archive extension for the Thunar File Manager lets you right-click files and folders to make or open zip and tar files
-
-- thunar-volman - Volume manager extension for the Thunar File Manager lets handles removable drives and media automatically
-  
-- gamemode - Background program and library tool if you play games on your computer this program turn performance boosts.
-
-- lib32-gamemode - Is 32-bit version of gamemode.
   
 - ly - Lightweight command-line Display Manager.
 
