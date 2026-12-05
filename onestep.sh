@@ -18,12 +18,6 @@ PACKAGESPACMAN=(
     "xorg-xinit"
     "xorg-server"
     "base-devel"
-    "thunar"
-    "thunar-archive-plugin"
-    "thunar-volman"
-    "mousepad"
-    "gamemode"
-    "lib32-gamemode"
     "ly"
 )
 
